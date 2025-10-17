@@ -1,0 +1,23 @@
+{
+  "name": "student-pages-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.0",
+    "body-parser": "^1.20.3",
+    "crypto-js": "^4.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0",
+    "octokit": "^5.0.3"
+  },
+  "description": "",
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
